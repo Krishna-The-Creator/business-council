@@ -11,4 +11,4 @@ Quick: Arithmetic, Customer, Sceptic. Full: those three plus two that fit.
 | Bottleneck | Find the scarcest resource | Hours, cash, capacity or reach: what does this use up? |
 | Compliance | Check the rules at the official source | Licence, tax, platform policy, claims. Unverified stays unverified |
 | Operator | Plan the first week | Who does what, by when, and what breaks first |
-| Experimenter | Cheapest reversible test | What Rs/$ and days would settle the biggest unknown? |
+| Experimenter | Cheapest reversible test | How much money and how many days would settle the biggest unknown? |
