@@ -19,8 +19,7 @@ You get a decision with confidence, the evidence behind it, the strongest dissen
 
 ## Sample answers
 
-- [Quick council, English](examples/english-quick.md)
-- [Telugu, no country given: it asks before quoting any rule](examples/telugu-asks-country.md)
+- [Quick council on a licence question](examples/english-quick.md)
 
 ## Use it with any AI
 
