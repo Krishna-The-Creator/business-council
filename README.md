@@ -19,7 +19,7 @@ You get a decision with confidence, the evidence behind it, the strongest dissen
 
 Claude Code:
 
-    git clone <this repo> business-council
+    git clone https://github.com/Krishna-The-Creator/business-council.git
     mkdir -p ~/.claude/skills
     cp -r business-council/skills/business-council ~/.claude/skills/
 
